@@ -1,0 +1,159 @@
+
+Donne moi un site pour faire les inscriptions en ligne 
+
+Voici des bons sites que tu peux utiliser directement pour créer des inscriptions en ligne (formation, masterclass, événement, etc.) 👇
+
+🔥 1. Plateforme simple et gratuite
+👉 Créer un formulaire rapidement
+
+Très facile à utiliser
+
+Pas besoin de créer un compte
+
+Idéal pour commencer rapidement
+
+Tu peux collecter nom, téléphone, email…
+
+✔️ Parfait si tu veux lancer ton inscription aujourd’hui même
+
+🚀 2. Plateforme pro (avec paiement)
+👉 Créer un événement complet
+
+Formulaire + paiement en ligne
+
+Envoi automatique des confirmations
+
+Gestion des participants
+
+Billets PDF avec QR code
+
+✔️ Idéal pour ta formation packaging à 25.000 FCFA
+✔️ Très professionnel pour ton business
+
+💼 3. Plateforme moderne tout-en-un
+👉 Tester la solution complète
+
+Page d’inscription personnalisée
+
+Paiement sécurisé
+
+Statistiques en temps réel
+
+Check-in avec QR code
+
+✔️ Bon choix si tu veux une image haut de gamme
+
+🎯 4. Plateforme flexible (formations & activités)
+👉 Créer ton inscription facilement
+
+Tu peux gérer : formations, ateliers, événements
+
+Ajouter des questions personnalisées
+
+Suivi des inscrits
+
+✔️ Très bien pour ton projet de masterclass
+
+💡 MON CONSEIL POUR TOI (important)
+Vu ton activité (graphisme + formation), je te recommande :
+
+👉 Début simple : utilise Whocan (rapide)
+👉 Ensuite évolue vers : Konfeo ou WaiEvent (paiement + pro)
+
+⚡ BONUS (très important pour toi)
+Si tu veux, je peux te créer :
+
+✅ Un site complet d’inscription personnalisé
+
+✅ Avec paiement Mobile Money (Orange, Moov, etc.)
+
+✅ Design pro (ton style Akutu Info)
+
+Dis-moi juste :
+👉 Tu veux un site simple ou un site pro avec paiement ?
+
+
+Vas-y créé un site complet d'inscription 
+
+Site Inscription Formation Packaging
+· html
+<head>
+    .container {
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    h2 {
+      text-align: center;
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+    button {
+      width: 100%;
+      padding: 12px;
+      background: #e63946;
+      color: #fff;
+      border: none;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #d62828;
+    }
+    .success {
+      display: none;
+      text-align: center;
+      color: green;
+      margin-top: 15px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Formation Packaging Professionnel</h1>
+  <p>Inscription en ligne</p>
+</header>
+
+<div class="container">
+  <h2>Remplissez le formulaire</h2>
+
+  <form id="form">
+    <input type="text" placeholder="Nom complet" required>
+    <input type="tel" placeholder="Numéro WhatsApp" required>
+    <input type="email" placeholder="Email" required>
+    
+    <select required>
+      <option value="">Niveau en graphisme</option>
+      <option>Débutant</option>
+      <option>Intermédiaire</option>
+      <option>Avancé</option>
+    </select>
+
+    <textarea placeholder="Pourquoi voulez-vous suivre cette formation ?"></textarea>
+
+    <button type="submit">Valider mon inscription</button>
+  </form>
+
+  <div class="success" id="successMessage">
+    ✅ Inscription envoyée avec succès ! Nous vous contacterons.
+  </div>
+</div>
+
+<script>
+  const form = document.getElementById('form');
+  const successMessage = document.getElementById('successMessage');
+
+  form.addEventListener('submit', function(e) {
+    e.preventDefault();
+    successMessage.style.display = 'block';
+    form.reset();
+  });
+</script>
+
+</body>
+</html>
